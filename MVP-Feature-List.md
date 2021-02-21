@@ -23,8 +23,8 @@
 ### 5. Reviews
 * Users can see the average rating from all submitted ratings
 * If a user has rented an instrument:
-> * They are able to rate the instrument 1-5 music notes
-> * They can leave a review
+    * They are able to rate the instrument 1-5 music notes
+    * They can leave a review
 
 ### 7. Production README
 * Brief explanation of what the app is and does
