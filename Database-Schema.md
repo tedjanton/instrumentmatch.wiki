@@ -1,1 +1,1 @@
-![GoodGames Database Schema]()
+![GoodGames Database Schema](https://github.com/tedjanton/instrumentmatch/blob/main/wikidocs/database-schema.png)
